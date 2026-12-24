@@ -28,7 +28,7 @@ npm run dev
 Never put a Supabase service-role key in frontend environment variables.
 
 ## Deploy to Vercel
-Import the GitHub repository into Vercel, set the two `VITE_SUPABASE_*` environment variables, then deploy. `vercel.json` provides SPA routing.
+Import the GitHub repository into Vercel, set the two `VITE_SUPABASE_*` environment variables, then deploy. `vercel.json` provides SPA routing. Production deployments are triggered by pushes to the `main` branch.
 
 ## Known MVP limitations
 - Current bot and ball interactions are local arcade logic; full server-authoritative physics and robust anti-cheat are not implemented yet.
